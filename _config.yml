@@ -7,8 +7,15 @@ aux_links:
   "ReWild Wicklow":
     - "https://rewildwicklow.ie/"
 
+aux_links_new_tab: true
+
 # Enable built-in search
 search_enabled: true
 
 # Optional: Set color scheme (light or dark)
 color_scheme: light
+
+logo: "/assets/rewild-logo.png"
+#favicon_ico: ""
+
+nav_enabled: true
