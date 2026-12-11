@@ -6,5 +6,7 @@ layout: home
 
 # ReWild Wicklow Software
 
-* [Data Collection](docs/data-collection/index.html)
+Documentation of the software & technologies we use
+
+* [Mapping & Data Collection](docs/data-collection/index.html)
 

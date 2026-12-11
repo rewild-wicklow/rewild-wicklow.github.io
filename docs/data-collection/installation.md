@@ -1,8 +1,8 @@
 ---
-title: Getting Started
-nav_order: 2
+title: Installation
 parent: Data Collection
+nav_order: 1
 ---
 
-# Getting Started
+# Installation
 heres how to get started
