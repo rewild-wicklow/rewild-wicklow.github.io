@@ -18,7 +18,7 @@ Keeping everything together makes it easier to plan new projects, track our impa
 {: .highlight }
 Our goal for the 2026 - 2027 planting season is to map & record the trees planted at every volunteer day. 
 
-The instructions below will walk you through the steps to take to record a tree planting volunteer day.
+The instructions below will walk you through the steps to record a tree planting volunteer day.
 
 
 
