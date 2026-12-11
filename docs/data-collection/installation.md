@@ -23,6 +23,6 @@ Message [Noel](https://wa.me/0871489355) on WhatsApp and ask for a username and 
 
 ## Login to the Mergin Maps App
 
-Open the app, and click the 'account' icon up in the top left - ![](/assets/data-collection/image14.jpg){: height="250" }
+Open the app, and click the 'account' icon up in the top left - ![screenshot](/assets/data-collection/image14.jpg){: width="50" }
 
 
