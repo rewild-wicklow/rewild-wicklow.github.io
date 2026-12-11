@@ -1,11 +1,3 @@
----
-title: Home
-nav_order: 1
-layout: home
----
+# ReWild Wicklow Software Documentation
 
-# ReWild Wicklow Software
-
-## Quick Links
-* [Data Collection](docs/data-collection.html)
-* [Troubleshooting](docs/troubleshooting.html)
+Published to Github Pages using Jekyll and the 'just the docs' theme
