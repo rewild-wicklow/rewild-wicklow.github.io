@@ -12,9 +12,17 @@ Work through these steps at home, or somewhere there's a good wifi connection **
 
 ## Install Mergin Maps
 
-For iPhones -
+Install from the App Store
+* For iPhone -
 [Apple Store](https://apps.apple.com/us/app/mergin-maps-qgis-in-pocket/id1478603559){: .btn }
 
-For Android Phones - [Play Store](https://play.google.com/store/apps/details?id=uk.co.lutraconsulting&utm_source=mergin-website&utm_medium=banner&utm_campaign=input){: .btn }
+* For Android - [Play Store](https://play.google.com/store/apps/details?id=uk.co.lutraconsulting&utm_source=mergin-website&utm_medium=banner&utm_campaign=input){: .btn }
+
+## Get an account
+Message [Noel](https://wa.me/0871489355) on WhatsApp and ask for a username and password.
+
+## Login to the Mergin Maps App
+
+Open the app, and click the 'account' icon up in the top left - ![](/assets/data-collection/image14.jpg){: height="250" }
 
 
