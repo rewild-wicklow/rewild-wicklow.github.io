@@ -4,9 +4,7 @@ nav_order: 1
 layout: home
 ---
 
-# ReWild Wicklow Software
-
-Documentation of the software & technologies we use
+# Documentation for ReWild Wicklow Software
 
 * [Mapping & Data Collection](docs/data-collection/index.html)
 
