@@ -19,7 +19,7 @@ Install from the App Store
 * For Android - [Play Store](https://play.google.com/store/apps/details?id=uk.co.lutraconsulting&utm_source=mergin-website&utm_medium=banner&utm_campaign=input){: .btn }
 
 ## Get an account
-Message [Noel](https://wa.me/0871489355) on WhatsApp and ask for a username and password.
+Message [Noel](https://wa.me/353871489355) on WhatsApp and ask for a username and password.
 
 ## Login to the Mergin Maps App
 
