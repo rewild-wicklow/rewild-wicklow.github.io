@@ -13,8 +13,9 @@ Each visit is recorded in a standard format: the number of trees planted that da
 
 The map and record of all Rewild Wicklow’s activities will grow over time and is designed to be long-lived and durable. 
 
-Keeping everything together makes it easier to plan new projects, track our progress and impact, and onboard new volunteers and staff. It can also support grant applications, conservation metrics, publicity and outreach.
+Keeping everything together makes it easier to plan new projects, track our impact, and onboard new volunteers and staff. It can also support grant applications, conservation metrics, publicity and outreach.
 
+{: .highlight }
 Our goal for the 2026 - 2027 planting season is to map & record the trees planted at every volunteer day. 
 
 The instructions below will walk you through the steps to take to record a tree planting volunteer day.
