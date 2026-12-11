@@ -6,6 +6,5 @@ layout: home
 
 # ReWild Wicklow Software
 
-## Quick Links
-* [Data Collection](docs/data-collection.html)
-* [Troubleshooting](docs/troubleshooting.html)
+* [Data Collection](docs/data-collection/index.html)
+

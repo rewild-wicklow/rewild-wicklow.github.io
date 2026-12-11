@@ -3,11 +3,11 @@ description: Documentation and User Guide for ReWild Wicklow software
 remote_theme: just-the-docs/just-the-docs
 
 # Optional: Add a top-right link back to your main project or website
-aux_links:
-  "ReWild Wicklow":
-    - "https://rewildwicklow.ie/"
-
-aux_links_new_tab: true
+#aux_links:
+#  "ReWild Wicklow":
+#    - "https://rewildwicklow.ie/"
+#
+#aux_links_new_tab: true
 
 # Enable built-in search
 search_enabled: true
@@ -15,7 +15,7 @@ search_enabled: true
 # Optional: Set color scheme (light or dark)
 color_scheme: light
 
-logo: "/assets/rewild-logo.png"
+#logo: "/assets/rewild-logo.png"
 #favicon_ico: ""
 
 nav_enabled: true
